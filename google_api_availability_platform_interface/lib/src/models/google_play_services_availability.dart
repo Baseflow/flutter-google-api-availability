@@ -52,15 +52,15 @@ class GooglePlayServicesAvailability {
   /// Returns a list with all possible Google Api Availability states.
   static const List<GooglePlayServicesAvailability> values =
       <GooglePlayServicesAvailability>[
-    success,
-    serviceMissing,
-    serviceUpdating,
-    serviceVersionUpdateRequired,
-    serviceDisabled,
-    serviceInvalid,
-    notAvailableOnPlatform,
-    unknown,
-  ];
+        success,
+        serviceMissing,
+        serviceUpdating,
+        serviceVersionUpdateRequired,
+        serviceDisabled,
+        serviceInvalid,
+        notAvailableOnPlatform,
+        unknown,
+      ];
 
   static const List<String> _names = <String>[
     'success',

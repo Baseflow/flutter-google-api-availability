@@ -9,21 +9,25 @@ void main() {
       expect(values.length, 8);
     });
 
-    test('check if corresponding status gets received when calling constructor',
-        () {
-      const values = GooglePlayServicesAvailability.values;
+    test(
+      'check if corresponding status gets received when calling constructor',
+      () {
+        const values = GooglePlayServicesAvailability.values;
 
-      for (var i = 0; i < values.length; i++) {
-        expect(values[i], GooglePlayServicesAvailability.byValue(i));
-      }
-    });
+        for (var i = 0; i < values.length; i++) {
+          expect(values[i], GooglePlayServicesAvailability.byValue(i));
+        }
+      },
+    );
 
     test('check if toString method returns the corresponding name', () {
       var playServicesAvailability =
           const GooglePlayServicesAvailability.private(0);
 
-      expect(playServicesAvailability.toString(),
-          'GooglePlayServicesAvailability.success');
+      expect(
+        playServicesAvailability.toString(),
+        'GooglePlayServicesAvailability.success',
+      );
     });
   });
 }
