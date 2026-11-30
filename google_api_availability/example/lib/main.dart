@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:google_api_availability/google_api_availability.dart';
 
@@ -79,8 +79,8 @@ class _MyAppState extends State<MyApp> {
     bool isUserResolvable;
 
     try {
-      isUserResolvable =
-          await GoogleApiAvailability.instance.isUserResolvable();
+      isUserResolvable = await GoogleApiAvailability.instance
+          .isUserResolvable();
     } on PlatformException {
       isUserResolvable = false;
     }
@@ -110,8 +110,8 @@ class _MyAppState extends State<MyApp> {
     bool errorDialogFragmentShown;
 
     try {
-      errorDialogFragmentShown =
-          await GoogleApiAvailability.instance.showErrorDialogFragment();
+      errorDialogFragmentShown = await GoogleApiAvailability.instance
+          .showErrorDialogFragment();
     } on PlatformException {
       errorDialogFragmentShown = false;
     }
