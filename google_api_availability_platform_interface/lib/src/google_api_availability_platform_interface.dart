@@ -40,7 +40,7 @@ abstract class GoogleApiAvailabilityPlatform extends PlatformInterface {
   /// This method is exposed for testing purposes only and should not be used by
   /// clients of the plugin.
   @visibleForTesting
-  static removeInstance() => _instance = null;
+  static Null removeInstance() => _instance = null;
 
   /// Returns the connection status of Google Play Service.
   ///

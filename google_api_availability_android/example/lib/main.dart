@@ -10,7 +10,7 @@ void main() => runApp(const MyApp());
 ///Creates the mutable state for this widget.
 class MyApp extends StatefulWidget {
   /// Named [key] parameter to identify a widget.
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
   // ignore: library_private_types_in_public_api

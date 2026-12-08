@@ -9,10 +9,10 @@ void main() => runApp(const MyApp());
 ///Creates the mutable state for this widget.
 class MyApp extends StatefulWidget {
   /// Named [key] parameter to identify a widget.
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
-  _MyAppState createState() => _MyAppState();
+  State<MyApp> createState() => _MyAppState();
 }
 
 class _MyAppState extends State<MyApp> {
@@ -134,8 +134,8 @@ class _MyAppState extends State<MyApp> {
           children: <Widget>[
             MaterialButton(
               onPressed: () => checkPlayServices(),
-              child: const Text('Get PlayServices availability'),
               color: Colors.red,
+              child: const Text('Get PlayServices availability'),
             ),
             Center(
               child: Text(
@@ -144,10 +144,10 @@ class _MyAppState extends State<MyApp> {
             ),
             MaterialButton(
               onPressed: () => checkPlayServices(true),
+              color: Colors.redAccent,
               child: const Text(
                 'Get PlayServices availability with fix dialog',
               ),
-              color: Colors.redAccent,
             ),
             Center(
               child: Text(
@@ -156,34 +156,34 @@ class _MyAppState extends State<MyApp> {
             ),
             MaterialButton(
               onPressed: () => makeGooglePlayServicesAvailable(),
-              child: const Text('Make Google Play Service available'),
               color: Colors.red,
+              child: const Text('Make Google Play Service available'),
             ),
             const SizedBox(height: 30),
             MaterialButton(
               onPressed: () => getErrorString(),
-              child: const Text('Get string of the error code'),
               color: Colors.red,
+              child: const Text('Get string of the error code'),
             ),
             Center(child: Text('Error string: $_errorString\n')),
             MaterialButton(
               onPressed: () => isUserResolvable(),
-              child: const Text('Error resolvable by user'),
               color: Colors.red,
+              child: const Text('Error resolvable by user'),
             ),
             Center(
               child: Text('Error resolvable by user: $_isUserResolvable\n'),
             ),
             MaterialButton(
               onPressed: () => showErrorNotification(),
-              child: const Text('Show error notification'),
               color: Colors.red,
+              child: const Text('Show error notification'),
             ),
             const SizedBox(height: 30),
             MaterialButton(
               onPressed: () => showErrorDialogFragment(),
-              child: const Text('Show error dialog fragment'),
               color: Colors.red,
+              child: const Text('Show error dialog fragment'),
             ),
             Center(
               child: Text('Error dialog shown: $_errorDialogFragmentShown\n'),
