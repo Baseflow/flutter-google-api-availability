@@ -1,3 +1,3 @@
-library google_api_availability_android;
+library;
 
 export 'src/google_api_availability_android.dart';

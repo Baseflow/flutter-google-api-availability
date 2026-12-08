@@ -1,3 +1,7 @@
+## 1.2.0
+
+* Raises the minimum SDK to Dart 3.12 and Flutter 3.44.
+
 ## 1.1.0
 
 * Fixed publishing warning and updated Dart SDK dependency from '>=2.15.0 <3.0.0' to '^3.5.0'.

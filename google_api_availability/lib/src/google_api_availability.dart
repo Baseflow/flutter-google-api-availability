@@ -53,8 +53,8 @@ class GoogleApiAvailability {
       throw UnsupportedError('This platform is not supported.');
     }
 
-    final errorString =
-        await GoogleApiAvailabilityPlatform.instance!.getErrorString();
+    final errorString = await GoogleApiAvailabilityPlatform.instance!
+        .getErrorString();
 
     return errorString;
   }
@@ -65,8 +65,8 @@ class GoogleApiAvailability {
       throw UnsupportedError('This platform is not supported.');
     }
 
-    final isUserResolvable =
-        await GoogleApiAvailabilityPlatform.instance!.isUserResolvable();
+    final isUserResolvable = await GoogleApiAvailabilityPlatform.instance!
+        .isUserResolvable();
 
     return isUserResolvable;
   }
@@ -94,8 +94,9 @@ class GoogleApiAvailability {
       throw UnsupportedError('This platform is not supported.');
     }
 
-    final showErrorDialogFragment =
-        await GoogleApiAvailabilityPlatform.instance!.showErrorDialogFragment();
+    final showErrorDialogFragment = await GoogleApiAvailabilityPlatform
+        .instance!
+        .showErrorDialogFragment();
 
     return showErrorDialogFragment;
   }
