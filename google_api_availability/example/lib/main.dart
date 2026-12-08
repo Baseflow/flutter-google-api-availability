@@ -79,8 +79,8 @@ class _MyAppState extends State<MyApp> {
     bool isUserResolvable;
 
     try {
-      isUserResolvable =
-          await GoogleApiAvailability.instance.isUserResolvable();
+      isUserResolvable = await GoogleApiAvailability.instance
+          .isUserResolvable();
     } on PlatformException {
       isUserResolvable = false;
     }
@@ -110,8 +110,8 @@ class _MyAppState extends State<MyApp> {
     bool errorDialogFragmentShown;
 
     try {
-      errorDialogFragmentShown =
-          await GoogleApiAvailability.instance.showErrorDialogFragment();
+      errorDialogFragmentShown = await GoogleApiAvailability.instance
+          .showErrorDialogFragment();
     } on PlatformException {
       errorDialogFragmentShown = false;
     }

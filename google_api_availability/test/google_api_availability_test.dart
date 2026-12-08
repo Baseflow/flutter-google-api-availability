@@ -49,8 +49,8 @@ void main() {
           ).thenAnswer((_) async => availability);
 
           // Act.
-          final googlePlayServiceAvailability =
-              await googleApiAvailability.checkGooglePlayServicesAvailability();
+          final googlePlayServiceAvailability = await googleApiAvailability
+              .checkGooglePlayServicesAvailability();
 
           // Assert.
           expect(googlePlayServiceAvailability, availability);
@@ -98,8 +98,8 @@ void main() {
         ).thenAnswer((_) async => expectedErrorString);
 
         // Act.
-        final errorString =
-            await const GoogleApiAvailability.private().getErrorString();
+        final errorString = await const GoogleApiAvailability.private()
+            .getErrorString();
 
         // Assert.
         expect(errorString, expectedErrorString);
@@ -192,8 +192,8 @@ void main() {
         ).thenAnswer((_) async => expectedShowDialogFragment);
 
         // Act.
-        final showErrorDialogFragment =
-            await googleApiAvailability.showErrorDialogFragment();
+        final showErrorDialogFragment = await googleApiAvailability
+            .showErrorDialogFragment();
 
         // Assert.
         expect(expectedShowDialogFragment, showErrorDialogFragment);
@@ -208,8 +208,8 @@ void main() {
         ).thenAnswer((_) async => expectedShowDialogFragment);
 
         // Act.
-        final showErrorDialogFragment =
-            await googleApiAvailability.showErrorDialogFragment();
+        final showErrorDialogFragment = await googleApiAvailability
+            .showErrorDialogFragment();
 
         // Assert.
         expect(expectedShowDialogFragment, showErrorDialogFragment);
