@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:google_api_availability_android/google_api_availability_android.dart';
 import 'package:google_api_availability_platform_interface/google_api_availability_platform_interface.dart';
@@ -10,7 +10,7 @@ void main() => runApp(const MyApp());
 ///Creates the mutable state for this widget.
 class MyApp extends StatefulWidget {
   /// Named [key] parameter to identify a widget.
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
   // ignore: library_private_types_in_public_api
@@ -81,8 +81,8 @@ class _MyAppState extends State<MyApp> {
     bool isUserResolvable;
 
     try {
-      isUserResolvable =
-          await GoogleApiAvailabilityAndroid().isUserResolvable();
+      isUserResolvable = await GoogleApiAvailabilityAndroid()
+          .isUserResolvable();
     } on PlatformException {
       isUserResolvable = false;
     }
@@ -112,8 +112,8 @@ class _MyAppState extends State<MyApp> {
     bool errorDialogFragmentShown;
 
     try {
-      errorDialogFragmentShown =
-          await GoogleApiAvailabilityAndroid().showErrorDialogFragment();
+      errorDialogFragmentShown = await GoogleApiAvailabilityAndroid()
+          .showErrorDialogFragment();
     } on PlatformException {
       errorDialogFragmentShown = false;
     }

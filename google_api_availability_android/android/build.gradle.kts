@@ -8,7 +8,7 @@ buildscript {
     }
 
     dependencies {
-        classpath("com.android.tools.build:gradle:9.1.0")
+        classpath("com.android.tools.build:gradle:9.1.1")
     }
 }
 
@@ -43,6 +43,6 @@ android {
 }
 
 dependencies {
-    implementation("com.google.android.gms:play-services-base:18.1.0")
-    implementation("androidx.annotation:annotation:1.1.0")
+    implementation("com.google.android.gms:play-services-base:18.11.1")
+    implementation("androidx.annotation:annotation:1.11.0")
 }

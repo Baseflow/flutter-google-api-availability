@@ -27,7 +27,8 @@ abstract class GoogleApiAvailabilityPlatform extends PlatformInterface {
   static set instance(GoogleApiAvailabilityPlatform? instance) {
     if (instance == null) {
       throw AssertionError(
-          'Platform interfaces can only be set to a non-null instance');
+        'Platform interfaces can only be set to a non-null instance',
+      );
     }
 
     PlatformInterface.verify(instance, _token);
@@ -39,7 +40,7 @@ abstract class GoogleApiAvailabilityPlatform extends PlatformInterface {
   /// This method is exposed for testing purposes only and should not be used by
   /// clients of the plugin.
   @visibleForTesting
-  static removeInstance() => _instance = null;
+  static Null removeInstance() => _instance = null;
 
   /// Returns the connection status of Google Play Service.
   ///
@@ -66,16 +67,12 @@ abstract class GoogleApiAvailabilityPlatform extends PlatformInterface {
 
   /// Returns a human-readable string of the error code.
   Future<String> getErrorString() {
-    throw UnimplementedError(
-      'getErrorString() has not been implemented.',
-    );
+    throw UnimplementedError('getErrorString() has not been implemented.');
   }
 
   /// Determines whether an error can be resolved via user action.
   Future<bool> isUserResolvable() {
-    throw UnimplementedError(
-      'isUserResolvable() has not been implemented.',
-    );
+    throw UnimplementedError('isUserResolvable() has not been implemented.');
   }
 
   /// Displays a notification for an error code, if it is resolvable by the user.

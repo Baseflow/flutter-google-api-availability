@@ -1,3 +1,7 @@
+## 5.2.0
+
+* Raises the minimum SDK to Dart 3.12 and Flutter 3.44.
+
 ## 5.1.0
 
 * Updates the minimum supported Flutter version to 3.24, matching the Dart 3.5
