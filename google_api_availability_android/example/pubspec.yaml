@@ -4,11 +4,13 @@ version: 1.0.0+1
 publish_to: none
 
 environment:
-  sdk: ^3.5.0
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.0.0
   google_api_availability_android:
     path: ../
   google_api_availability_platform_interface: ^1.0.1
