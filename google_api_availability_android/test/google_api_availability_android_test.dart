@@ -73,8 +73,8 @@ void main() {
         );
 
         // Act
-        final errorStringResult =
-            await GoogleApiAvailabilityAndroid().getErrorString();
+        final errorStringResult = await GoogleApiAvailabilityAndroid()
+            .getErrorString();
 
         //Assert
         expect(errorStringResult, "ErrorString is null");
@@ -93,8 +93,8 @@ void main() {
         );
 
         // Act
-        final errorString =
-            await GoogleApiAvailabilityAndroid().getErrorString();
+        final errorString = await GoogleApiAvailabilityAndroid()
+            .getErrorString();
 
         // Assert
         expect(errorString, "SUCCESS");
@@ -115,8 +115,8 @@ void main() {
       );
 
       // Act
-      final isUserResolvableResult =
-          await GoogleApiAvailabilityAndroid().isUserResolvable();
+      final isUserResolvableResult = await GoogleApiAvailabilityAndroid()
+          .isUserResolvable();
 
       // Assert
       expect(isUserResolvableResult, false);
@@ -132,8 +132,8 @@ void main() {
       );
 
       // Act
-      final isUserResolvable =
-          await GoogleApiAvailabilityAndroid().isUserResolvable();
+      final isUserResolvable = await GoogleApiAvailabilityAndroid()
+          .isUserResolvable();
 
       // Assert
       expect(isUserResolvable, true);
@@ -153,8 +153,8 @@ void main() {
       );
 
       // Act
-      final showErrorDialogFragmentResult =
-          await GoogleApiAvailabilityAndroid().showErrorDialogFragment();
+      final showErrorDialogFragmentResult = await GoogleApiAvailabilityAndroid()
+          .showErrorDialogFragment();
 
       // Assert
       expect(showErrorDialogFragmentResult, false);
@@ -170,8 +170,8 @@ void main() {
       );
 
       // Act
-      final showErrorDialogFragment =
-          await GoogleApiAvailabilityAndroid().showErrorDialogFragment();
+      final showErrorDialogFragment = await GoogleApiAvailabilityAndroid()
+          .showErrorDialogFragment();
 
       // Assert
       expect(showErrorDialogFragment, true);

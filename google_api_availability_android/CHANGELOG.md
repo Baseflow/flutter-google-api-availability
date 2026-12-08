@@ -1,3 +1,8 @@
+## 1.3.0
+
+* Raises the minimum SDK to Dart 3.12 and Flutter 3.44.
+* Updates the Android Gradle Plugin to 9.1.1, the minimum Flutter 3.50 supports.
+
 ## 1.2.0
 
 * Updates the minimum supported Flutter version to 3.24, matching the Dart 3.5
