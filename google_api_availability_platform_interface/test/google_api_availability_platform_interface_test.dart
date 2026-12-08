@@ -40,89 +40,95 @@ void main() {
     });
 
     test(
-        'Default implementation of checkGooglePlayServicesAvailability should throw unimplemented error',
-        () {
-      // Arrange
-      final googleApiAvailabilityPlatform =
-          ExtendsGoogleApiAvailabilityPlatform();
+      'Default implementation of checkGooglePlayServicesAvailability should throw unimplemented error',
+      () {
+        // Arrange
+        final googleApiAvailabilityPlatform =
+            ExtendsGoogleApiAvailabilityPlatform();
 
-      // Act & Assert
-      expect(
-        () =>
-            googleApiAvailabilityPlatform.checkGooglePlayServicesAvailability(),
-        throwsUnimplementedError,
-      );
-    });
-
-    test(
-        'Default implementation of makeGooglePlayServicesAvailable should throw unimplemented error',
-        () {
-      // Arrange
-      final googleApiAvailabilityPlatform =
-          ExtendsGoogleApiAvailabilityPlatform();
-
-      // Act & Assert
-      expect(
-        () => googleApiAvailabilityPlatform.makeGooglePlayServicesAvailable(),
-        throwsUnimplementedError,
-      );
-    });
+        // Act & Assert
+        expect(
+          () => googleApiAvailabilityPlatform
+              .checkGooglePlayServicesAvailability(),
+          throwsUnimplementedError,
+        );
+      },
+    );
 
     test(
-        'Default implementation of getErrorString should throw unimplemented error',
-        () {
-      // Arrange
-      final googleApiAvailabilityPlatform =
-          ExtendsGoogleApiAvailabilityPlatform();
+      'Default implementation of makeGooglePlayServicesAvailable should throw unimplemented error',
+      () {
+        // Arrange
+        final googleApiAvailabilityPlatform =
+            ExtendsGoogleApiAvailabilityPlatform();
 
-      // Act & Assert
-      expect(
-        () => googleApiAvailabilityPlatform.getErrorString(),
-        throwsUnimplementedError,
-      );
-    });
-
-    test(
-        'Default implementation of isUserResolvable should throw unimplemented error',
-        () {
-      // Arrange
-      final googleApiAvailabilityPlatform =
-          ExtendsGoogleApiAvailabilityPlatform();
-
-      // Act & Assert
-      expect(
-        () => googleApiAvailabilityPlatform.isUserResolvable(),
-        throwsUnimplementedError,
-      );
-    });
+        // Act & Assert
+        expect(
+          () => googleApiAvailabilityPlatform.makeGooglePlayServicesAvailable(),
+          throwsUnimplementedError,
+        );
+      },
+    );
 
     test(
-        'Default implementation of showErrorNotification should throw unimplemented error',
-        () {
-      // Arrange
-      final googleApiAvailabilityPlatform =
-          ExtendsGoogleApiAvailabilityPlatform();
+      'Default implementation of getErrorString should throw unimplemented error',
+      () {
+        // Arrange
+        final googleApiAvailabilityPlatform =
+            ExtendsGoogleApiAvailabilityPlatform();
 
-      // Act & Assert
-      expect(
-        () => googleApiAvailabilityPlatform.showErrorNotification(),
-        throwsUnimplementedError,
-      );
-    });
+        // Act & Assert
+        expect(
+          () => googleApiAvailabilityPlatform.getErrorString(),
+          throwsUnimplementedError,
+        );
+      },
+    );
 
     test(
-        'Default implementation of showErrorDialogFragment should throw unimplemented error',
-        () {
-      // Arrange
-      final googleApiAvailabilityPlatform =
-          ExtendsGoogleApiAvailabilityPlatform();
+      'Default implementation of isUserResolvable should throw unimplemented error',
+      () {
+        // Arrange
+        final googleApiAvailabilityPlatform =
+            ExtendsGoogleApiAvailabilityPlatform();
 
-      // Act & Assert
-      expect(
-        () => googleApiAvailabilityPlatform.showErrorDialogFragment(),
-        throwsUnimplementedError,
-      );
-    });
+        // Act & Assert
+        expect(
+          () => googleApiAvailabilityPlatform.isUserResolvable(),
+          throwsUnimplementedError,
+        );
+      },
+    );
+
+    test(
+      'Default implementation of showErrorNotification should throw unimplemented error',
+      () {
+        // Arrange
+        final googleApiAvailabilityPlatform =
+            ExtendsGoogleApiAvailabilityPlatform();
+
+        // Act & Assert
+        expect(
+          () => googleApiAvailabilityPlatform.showErrorNotification(),
+          throwsUnimplementedError,
+        );
+      },
+    );
+
+    test(
+      'Default implementation of showErrorDialogFragment should throw unimplemented error',
+      () {
+        // Arrange
+        final googleApiAvailabilityPlatform =
+            ExtendsGoogleApiAvailabilityPlatform();
+
+        // Act & Assert
+        expect(
+          () => googleApiAvailabilityPlatform.showErrorDialogFragment(),
+          throwsUnimplementedError,
+        );
+      },
+    );
   });
 }
 
